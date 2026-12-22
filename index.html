@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LinkedIn für Geschäftsführer in der Schweiz – Krist Pjetraj</title>
 <link rel="canonical" href="https://kristpjetraj.com/">
-<meta name="description" content="Ich übernehme LinkedIn für Gründer und Geschäftsführer von Schweizer B2B-Unternehmen: Themen, Beiträge und Umsetzung, im direkten Austausch mit dir.">
+<meta name="description" content="Ich übernehme LinkedIn für Gründer und Geschäftsführer von Schweizer B2B-Unternehmen. Du arbeitest direkt mit mir und gibst jeden Beitrag frei.">
 <meta property="og:title" content="Krist Pjetraj – LinkedIn für Geschäftsführer">
 <meta property="og:description" content="Ich lerne dein Unternehmen kennen, entwickle Themen, schreibe deine Beiträge und nehme dir LinkedIn ab.">
 <meta property="og:url" content="https://kristpjetraj.com/">
@@ -609,6 +609,14 @@ footer {
 .footer-links a{white-space:nowrap}
 
 /* FIT */
+.faq-list{grid-column:1/-1;margin-top:clamp(24px,4vw,40px);border-top:2px solid var(--black)}
+.faq-item{border-bottom:1px solid var(--gray-300)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:clamp(20px,3vw,28px) 0}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.75rem;font-weight:300;line-height:1;flex:none;transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--black);outline-offset:4px}
+.faq-item p{max-width:62ch;padding:0 0 clamp(20px,3vw,28px)}
 .fit-cols{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:var(--grid-gutter);margin-top:clamp(8px,2vw,16px)}
 .fit-cols h3{font-size:1rem;font-weight:600;border-top:2px solid var(--black);padding-top:20px;margin-bottom:12px}
 .fit-cols ul{list-style:none;padding:0;margin:0}
@@ -652,7 +660,7 @@ body.nav-locked{overflow:hidden}
   <ul id="nav-menu" class="nav-links">
     <li><a href="#about">Über mich</a></li>
     <li><a href="#services">Angebot</a></li>
-    <li><a href="#process">Ablauf</a></li>
+    <li><a href="#faq">Fragen</a></li>
     <li><a href="blog/">Blog</a></li>
     <li><a href="gespraech/">Erstgespräch</a></li>
   </ul>
@@ -663,12 +671,12 @@ body.nav-locked{overflow:hidden}
 <section class="hero grid-wrapper">
   <div class="grid">
     <div class="hero-rule"></div>
-    <div class="hero-title t-display">
+    <h1 class="hero-title t-display" style="margin:0">
       <span class="line"><span style="--d:0.15s">Du hast</span></span>
       <span class="line"><span style="--d:0.3s">die Lösung.</span></span>
-    </div>
+    </h1>
     <div class="hero-meta r r-d2">
-      <p><strong style="color:var(--black);font-weight:600">Deine Kunden wissen es nur noch nicht.</strong> Ich übernehme LinkedIn für Gründer und Geschäftsführer etablierter Schweizer B2B-Unternehmen. Damit die Leute, auf die es in deiner Branche ankommt, wissen, wer du bist und wofür dein Unternehmen steht.</p>
+      <p><strong style="color:var(--black);font-weight:600">Deine Kunden wissen es nur noch nicht.</strong> Ich übernehme LinkedIn für Gründer und Geschäftsführer etablierter Schweizer B2B-Unternehmen. Du erzählst mir, was bei euch läuft, ich mache daraus Beiträge in deinem Namen. So erfahren die Leute, auf die es in deiner Branche ankommt, wer du bist und was dein Unternehmen kann.</p>
     </div>
     <div class="hero-cta-area r r-d3">
       <a href="gespraech/" class="btn btn-primary">
@@ -680,16 +688,29 @@ body.nav-locked{overflow:hidden}
   </div>
 </section>
 
-<!-- SITUATION -->
+<!-- WARUM LINKEDIN -->
+<section id="warum" class="grid-wrapper">
+  <div class="grid">
+    <div class="section-rule r"></div>
+  </div>
+  <div class="grid">
+    <div class="section-content-wide r r-d1">
+      <h2 class="t-headline" style="margin-bottom: 24px;">Warum LinkedIn?</h2>
+      <p class="t-body-lg">Weil deine Kunden dort mit Name, Funktion und Firma zu finden sind. Über fünf Millionen Menschen in der Schweiz haben ein LinkedIn-Profil. Gut möglich, dass einige davon sonst an der Messe vor dir stehen oder dass du sie über drei Ecken kennst.</p>
+      <p class="t-body-lg" style="margin-top:20px"><strong style="color:var(--black);font-weight:600">Von allen LinkedIn-Nutzern veröffentlicht nur rund 1&nbsp;% regelmässig eigene Beiträge.</strong> Vielleicht gehört von deinen Mitbewerbern noch keiner dazu. Wer in seiner Branche dauerhaft präsent ist, hat darum grosse Chancen, in seiner Zielgruppe bekannt zu sein.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ZIEL -->
 <section class="grid-wrapper">
   <div class="grid">
     <div class="section-rule r"></div>
   </div>
   <div class="grid">
     <div class="section-content-wide r r-d1">
-      <p class="t-headline" style="margin-bottom: 24px;">Du musst kein LinkedIn-Influencer werden.</p>
-      <p class="t-body-lg">Das ist auch nicht das Ziel. Es geht nicht darum, dass dich alle kennen. Es reicht, wenn die richtigen Leute dich kennen: potenzielle Kunden, Partner und die wichtigsten Köpfe deiner Branche. Dein Unternehmen macht gute Arbeit, ausserhalb deines Netzwerks weiss das aber kaum jemand. Ich sorge dafür, dass sich das ändert, bevor ihr zum ersten Mal miteinander sprecht.</p>
-      <p class="t-body-lg" style="margin-top:20px"><strong style="color:var(--black);font-weight:600">Das Ziel ist erreicht, wenn du dich in deiner Branche nicht mehr vorstellen musst.</strong> Die Leute wissen schon, was du kannst und was du anbietest.</p>
+      <h2 class="t-headline" style="margin-bottom: 24px;">Du musst kein LinkedIn-Influencer werden.</h2>
+      <p class="t-body-lg">Es reicht, wenn die richtigen Leute dich kennen: mögliche Kunden, Partner und die wichtigsten Köpfe in deinem Markt. <strong style="color:var(--black);font-weight:600">Geschafft ist es, wenn du dich in deiner Branche nicht mehr vorstellen musst.</strong></p>
     </div>
   </div>
 </section>
@@ -698,49 +719,12 @@ body.nav-locked{overflow:hidden}
 <section id="services" class="grid-wrapper">
   <div class="grid">
     <div class="section-rule r"></div>
-    <div class="section-content-col r r-d1">
-      <h2 class="t-headline" style="margin-bottom: 24px;">Ich schreibe nicht einfach deine LinkedIn-Beiträge.</h2>
-      <p class="t-body-lg">Bevor ich etwas für dich schreibe, will ich verstehen, wie dein Unternehmen funktioniert. Was verkaufst du? Wer sind deine Kunden und was beschäftigt sie? Was unterscheidet euch von anderen Anbietern? Wo hakt es gerade?</p>
-    </div>
   </div>
-  <div class="grid" style="margin-top: clamp(32px, 5vw, 56px);">
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Deine Branche im Blick</h3></div>
-      <div class="service-desc"><p class="t-body">Ich verfolge regelmässig, was in deiner Branche passiert: neue Entwicklungen, Fragen deiner Kunden, Themen der Konkurrenz. Daraus mache ich Vorschläge für Beiträge.</p></div>
-    </div>
-    <div class="service-item r r-d1">
-      <div class="service-name"><h3 class="t-subhead">Regelmässiger Austausch</h3></div>
-      <div class="service-desc"><p class="t-body">Wir sprechen in einem festen Rhythmus, persönlich oder am Telefon. Du erzählst, was im Unternehmen läuft. Ich bringe Updates, Ideen und den Stand der Beiträge mit.</p></div>
-    </div>
-    <div class="service-item r r-d2">
-      <div class="service-name"><h3 class="t-subhead">Mitdenken</h3></div>
-      <div class="service-desc"><p class="t-body">Ich bringe eigene Themen ein und frage nach, wenn mir eine Aussage oder die Beschreibung deines Angebots nicht einleuchtet. Fällt mir etwas auf, melde ich mich von mir aus.</p></div>
-    </div>
-    <div class="service-item r r-d2">
-      <div class="service-name"><h3 class="t-subhead">Persönlich betreut</h3></div>
-      <div class="service-desc"><p class="t-body">Du arbeitest mit mir selbst, ohne Account Manager und ohne Zwischenstufen. Ich übernehme Planung, Texte und Abstimmung. Du gibst frei.</p></div>
-    </div>
-  </div>
-  <div class="grid" style="margin-top: clamp(32px, 5vw, 56px);">
-    <div class="section-content-col r">
-      <p class="t-body-lg">Du kümmerst dich um dein Unternehmen. Ich kümmere mich darum, dass auf LinkedIn etwas passiert. Wir arbeiten eng zusammen, nach aussen klingt es weiterhin nach dir.</p>
-      <p class="t-body-lg" style="margin-top:20px">Wenn LinkedIn Teil von etwas Grösserem werden soll, schaue ich mir auch Website und übriges Marketing mit dir an.</p>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section id="process" class="grid-wrapper">
   <div class="grid">
-    <div class="section-rule r"></div>
-    <div class="section-content-col r r-d1">
-      <h2 class="t-headline">So läuft die Zusammenarbeit</h2>
-    </div>
-    <div class="process-grid r r-d2">
-      <div class="process-item"><h3>Kennenlernen</h3><p>Wir sprechen über dein Angebot, deine Kunden, deine Branche und das, was dich gerade beschäftigt. Ich will verstehen, was deine Kunden wirklich interessiert.</p></div>
-      <div class="process-item"><h3>Themen finden</h3><p>Ich entwickle Themen und bringe Ideen ein. Wir schauen, was im Unternehmen passiert und welche Fragen deine Kunden haben.</p></div>
-      <div class="process-item"><h3>Umsetzen</h3><p>Ich schreibe deine Beiträge und stimme sie mit dir ab. Du musst weder selbst schreiben noch ständig Ideen liefern. Kein Beitrag geht online, bevor du ihn freigegeben hast.</p></div>
-      <div class="process-item"><h3>Dranbleiben</h3><p>LinkedIn ist keine einmalige Kampagne. Wir bleiben im Austausch, schauen, was funktioniert, und entwickeln die Inhalte weiter.</p></div>
+    <div class="section-content-wide r r-d1">
+      <h2 class="t-headline" style="margin-bottom: 24px;">Bei dir ist für LinkedIn niemand zuständig. Ab jetzt bin ich es.</h2>
+      <p class="t-body-lg">Zuerst lerne ich dein Unternehmen kennen: was ihr verkauft, wer bei euch kauft und warum. Danach komme ich mit Themen auf dich zu, schreibe die Beiträge und plane sie ein. Du liest sie und gibst sie frei.</p>
+      <p class="t-body-lg" style="margin-top:20px">Du arbeitest direkt mit mir, ohne Account Manager dazwischen. Auf Wunsch schaue ich mir auch deine Website und dein übriges Marketing an.</p>
     </div>
   </div>
 </section>
@@ -753,11 +737,33 @@ body.nav-locked{overflow:hidden}
       <h2 class="t-headline" style="margin-bottom: 24px;">Für wen das passt</h2>
     </div>
     <div class="fit-cols r r-d2">
-      <div><h3>Es passt, wenn</h3><ul><li>du ein etabliertes B2B-Unternehmen in der Schweiz führst, etwa mit 10 bis 200 Mitarbeitenden.</li><li>dein Angebot funktioniert und deine Kunden zufrieden sind.</li><li>dir LinkedIn wichtig ist, dir aber die Zeit dafür fehlt.</li><li>du jemanden suchst, der dein Unternehmen versteht und selbst mitdenkt.</li><li>du dir regelmässig ein wenig Zeit für den Austausch nimmst.</li></ul></div>
-      <div><h3>Es passt weniger, wenn</h3><ul><li>du möglichst viele Beiträge zum tiefsten Preis suchst.</li><li>es dir vor allem um Reichweite und Likes geht.</li><li>du Texte bestellen willst, ohne dich auszutauschen.</li><li>du erwartest, dass LinkedIn in wenigen Wochen von selbst neue Kunden bringt.</li></ul></div>
+      <div><h3>Es passt, wenn</h3><ul><li>deine Kunden zufrieden sind, dich ausserhalb deines Netzwerks aber kaum jemand kennt.</li><li>du LinkedIn schon länger angehen willst und im Alltag nicht dazu kommst.</li><li>du dir Zeit für Gespräche nimmst und offen erzählst, was dich im Geschäft beschäftigt.</li></ul></div>
+      <div><h3>Es passt weniger, wenn</h3><ul><li>es dir vor allem um die Menge der Beiträge geht.</li><li>dir Likes wichtiger sind als die Frage, von wem sie kommen.</li><li>du Texte bestellen willst, ohne mit mir zu sprechen.</li><li>du in wenigen Wochen neue Kunden erwartest.</li></ul></div>
     </div>
-    <div class="section-content-col r" style="margin-top: clamp(24px, 4vw, 40px);">
-      <p class="t-body-lg">Ich arbeite mit Unternehmen, bei denen ich wirklich etwas bewegen kann.</p>
+    <div class="section-content-col r" style="margin-top: clamp(32px, 5vw, 48px);">
+      <a href="gespraech/" class="btn btn-primary">
+        Lass uns sprechen
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="grid-wrapper">
+  <div class="grid">
+    <div class="section-rule r"></div>
+    <div class="section-content-col r r-d1">
+      <h2 class="t-headline">Häufige Fragen</h2>
+    </div>
+    <div class="faq-list r r-d2">
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie viel Zeit kostet mich das?</h3></summary><p class="t-body">Rechne mit rund zwei Stunden im Monat, für unsere Gespräche und zum Lesen der Entwürfe. Das Schreiben und Einplanen liegt bei mir.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie läuft die Zusammenarbeit?</h3></summary><p class="t-body">Ich recherchiere aktuelle und spannende Themen aus deiner Branche. Du erzählst mir, was im Betrieb gerade los ist. Daraus entstehen die Beiträge, die du danach zur Freigabe bekommst.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Klingt das noch nach mir?</h3></summary><p class="t-body">Ja. Ich nehme deine Aussagen, deine Worte und deine Meinungen. Fehlt mir etwas, frage ich nach. Wenn du ein Wort nie sagen würdest, streichst du es und ich merke mir das für alle weiteren Beiträge.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Geht etwas ohne meine Freigabe raus?</h3></summary><p class="t-body">Nein. Jeder Beitrag wartet, bis du ihn gelesen und freigegeben hast.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Muss ich mich auf LinkedIn auskennen?</h3></summary><p class="t-body">Nein, es genügt, wenn du dein Geschäft kennst. Ich schaue mir an, welche Beiträge funktionieren, und richte die nächsten danach aus.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie schnell sehe ich etwas?</h3></summary><p class="t-body">Das hängt davon ab, wo du heute stehst. Bei einem Kunden kam das erste Gespräch mit einem Interessenten nach drei Tagen, schneller ging es bisher nie. In einer Branche bekannt zu werden, braucht Geduld. Ein Datum verspreche ich dir darum nicht.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Was kostet das?</h3></summary><p class="t-body">Das hängt vom Umfang ab. Was du brauchst und was das kostet, klären wir im Gespräch.</p></details>
     </div>
   </div>
 </section>
@@ -774,8 +780,8 @@ body.nav-locked{overflow:hidden}
     <div class="about-text-col r r-d1">
       <div class="about-text t-body-lg">
         <p><strong>Betriebsökonom mit Kreativdrang.</strong> Ich denke in Zahlen, aber lebe für Geschichten.</p>
-        <p>Ich habe Marketing und Innovation studiert (BBA) und arbeite seit rund sechs Jahren im Marketing, davon rund drei Jahre im B2B-Marketing bei myclimate. Dort ging es um Content, Kampagnen, Marketing-Automation und digitale Kommunikation.</p>
-        <p>Mich interessiert, wie Unternehmen funktionieren: warum Kunden kaufen, was sie zögern lässt und was ein Angebot von anderen unterscheidet. Deshalb frage ich viel, bevor ich schreibe. Du arbeitest direkt mit mir, ohne Account Manager dazwischen.</p>
+        <p>Ich bin Krist Pjetraj aus Zürich. Studiert habe ich Marketing und Innovation (BBA). Seit rund sechs Jahren arbeite ich im Marketing, drei davon im B2B bei myclimate.</p>
+        <p>Du bist so nah an deinem Geschäft, dass du nicht mehr siehst, was daran für andere interessant ist. Ein Satz, den du am Telefon nebenbei sagst, kann für deinen Kunden neu sein. Ich höre von aussen zu und hake an diesen Stellen ein.</p>
       </div>
     </div>
   </div>
@@ -787,7 +793,7 @@ body.nav-locked{overflow:hidden}
     <div class="grid">
       <div class="section-content-col r r-d1">
         <h2 class="t-headline">Lass uns sprechen.</h2>
-        <p class="t-body-lg">Erzähl mir, was du machst. Wir schauen gemeinsam, ob es passt. Das erste Gespräch dauert 30 Minuten und ist unverbindlich.</p>
+        <p class="t-body-lg">Erzähl mir, was du machst und wen du erreichen willst. Dann schauen wir gemeinsam, ob es passt.</p>
         <a href="gespraech/" class="btn-white">
           Termin für 30 Minuten wählen
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"/></svg>
