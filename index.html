@@ -609,6 +609,14 @@ footer {
 .footer-links a{white-space:nowrap}
 
 /* FIT */
+.faq-list{grid-column:1/-1;margin-top:clamp(24px,4vw,40px);border-top:2px solid var(--black)}
+.faq-item{border-bottom:1px solid var(--gray-300)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:clamp(20px,3vw,28px) 0}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.75rem;font-weight:300;line-height:1;flex:none;transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--black);outline-offset:4px}
+.faq-item p{max-width:62ch;padding:0 0 clamp(20px,3vw,28px)}
 .fit-cols{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:var(--grid-gutter);margin-top:clamp(8px,2vw,16px)}
 .fit-cols h3{font-size:1rem;font-weight:600;border-top:2px solid var(--black);padding-top:20px;margin-bottom:12px}
 .fit-cols ul{list-style:none;padding:0;margin:0}
@@ -729,7 +737,7 @@ body.nav-locked{overflow:hidden}
       <h2 class="t-headline" style="margin-bottom: 24px;">Für wen das passt</h2>
     </div>
     <div class="fit-cols r r-d2">
-      <div><h3>Es passt, wenn</h3><ul><li>du ein etabliertes B2B-Unternehmen in der Schweiz führst, etwa mit 10 bis 200 Mitarbeitenden.</li><li>deine Kunden zufrieden sind, dich ausserhalb deines Netzwerks aber kaum jemand kennt.</li><li>du LinkedIn schon länger angehen willst und im Alltag nicht dazu kommst.</li><li>du dir Zeit für Gespräche nimmst und offen erzählst, was dich im Geschäft beschäftigt.</li></ul></div>
+      <div><h3>Es passt, wenn</h3><ul><li>deine Kunden zufrieden sind, dich ausserhalb deines Netzwerks aber kaum jemand kennt.</li><li>du LinkedIn schon länger angehen willst und im Alltag nicht dazu kommst.</li><li>du dir Zeit für Gespräche nimmst und offen erzählst, was dich im Geschäft beschäftigt.</li></ul></div>
       <div><h3>Es passt weniger, wenn</h3><ul><li>es dir vor allem um die Menge der Beiträge geht.</li><li>dir Likes wichtiger sind als die Frage, von wem sie kommen.</li><li>du Texte bestellen willst, ohne mit mir zu sprechen.</li><li>du in wenigen Wochen neue Kunden erwartest.</li></ul></div>
     </div>
     <div class="section-content-col r" style="margin-top: clamp(32px, 5vw, 48px);">
@@ -748,35 +756,14 @@ body.nav-locked{overflow:hidden}
     <div class="section-content-col r r-d1">
       <h2 class="t-headline">Häufige Fragen</h2>
     </div>
-  </div>
-  <div class="grid" style="margin-top: clamp(32px, 5vw, 56px);">
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Wie viel Zeit kostet mich das?</h3></div>
-      <div class="service-desc"><p class="t-body">Du brauchst Zeit für unsere Gespräche und zum Lesen der Entwürfe. Rechne mit [KRIST: Zeitaufwand pro Monat einsetzen]. Das Schreiben und Einplanen liegt bei mir.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Wie läuft die Zusammenarbeit?</h3></div>
-      <div class="service-desc"><p class="t-body">Wir sprechen in einem festen Rhythmus miteinander: [KRIST: Rhythmus einsetzen]. Vorher schicke ich dir meine Fragen, damit du weisst, worum es geht. Die Gespräche führe ich selbst. Aus deinen Antworten entstehen die Beiträge, die du danach zur Freigabe bekommst.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Klingt das noch nach mir?</h3></div>
-      <div class="service-desc"><p class="t-body">Das ist mein Ziel, darum gehe ich von dem aus, was du im Gespräch gesagt hast. Fehlt mir etwas, frage ich nach. Wenn du ein Wort nie sagen würdest, streichst du es und ich merke mir das für alle weiteren Beiträge.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Geht etwas ohne meine Freigabe raus?</h3></div>
-      <div class="service-desc"><p class="t-body">Nein. Jeder Beitrag wartet, bis du ihn gelesen und freigegeben hast.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Muss ich mich auf LinkedIn auskennen?</h3></div>
-      <div class="service-desc"><p class="t-body">Nein, es genügt, wenn du dein Geschäft kennst. Ich schaue mir an, welche Beiträge funktionieren, und richte die nächsten danach aus.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Wie schnell sehe ich etwas?</h3></div>
-      <div class="service-desc"><p class="t-body">Den ersten Entwurf bekommst du [KRIST: Zeit bis zum ersten Entwurf einsetzen]. In einer Branche bekannt zu werden, braucht Geduld. Wie lange das dauert, hängt davon ab, wo du heute stehst. Ein Datum verspreche ich dir darum nicht.</p></div>
-    </div>
-    <div class="service-item r">
-      <div class="service-name"><h3 class="t-subhead">Was kostet das?</h3></div>
-      <div class="service-desc"><p class="t-body">Das hängt vom Umfang ab. Was du brauchst und was das kostet, klären wir im Gespräch.</p></div>
+    <div class="faq-list r r-d2">
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie viel Zeit kostet mich das?</h3></summary><p class="t-body">Rechne mit rund zwei Stunden im Monat, für unsere Gespräche und zum Lesen der Entwürfe. Das Schreiben und Einplanen liegt bei mir.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie läuft die Zusammenarbeit?</h3></summary><p class="t-body">Ich recherchiere aktuelle und spannende Themen aus deiner Branche. Du erzählst mir, was im Betrieb gerade los ist. Daraus entstehen die Beiträge, die du danach zur Freigabe bekommst.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Klingt das noch nach mir?</h3></summary><p class="t-body">Ja. Ich nehme deine Aussagen, deine Worte und deine Meinungen. Fehlt mir etwas, frage ich nach. Wenn du ein Wort nie sagen würdest, streichst du es und ich merke mir das für alle weiteren Beiträge.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Geht etwas ohne meine Freigabe raus?</h3></summary><p class="t-body">Nein. Jeder Beitrag wartet, bis du ihn gelesen und freigegeben hast.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Muss ich mich auf LinkedIn auskennen?</h3></summary><p class="t-body">Nein, es genügt, wenn du dein Geschäft kennst. Ich schaue mir an, welche Beiträge funktionieren, und richte die nächsten danach aus.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Wie schnell sehe ich etwas?</h3></summary><p class="t-body">Das hängt davon ab, wo du heute stehst. Bei einem Kunden kam das erste Gespräch mit einem Interessenten nach drei Tagen, schneller ging es bisher nie. In einer Branche bekannt zu werden, braucht Geduld. Ein Datum verspreche ich dir darum nicht.</p></details>
+      <details class="faq-item"><summary><h3 class="t-subhead">Was kostet das?</h3></summary><p class="t-body">Das hängt vom Umfang ab. Was du brauchst und was das kostet, klären wir im Gespräch.</p></details>
     </div>
   </div>
 </section>
